@@ -1,0 +1,51 @@
+﻿food_id,food_name,category,price_RM,ingredients,description,spicy_level,dietary_type
+F001,Chicken Fried Rice,Rice,10.9,"Rice, chicken, egg, carrot, peas, soy sauce",Fried rice cooked with chicken and vegetables.,Mild,Non-vegetarian
+F002,Vegetable Fried Rice,Rice,9.9,"Rice, carrot, peas, cabbage, egg, soy sauce",Fried rice with mixed vegetables.,Not spicy,Vegetarian
+F003,Beef Fried Rice,Rice,12.9,"Rice, beef, egg, carrot, peas, soy sauce",Fried rice with sliced beef and vegetables.,Mild,Non-vegetarian
+F004,Nasi Goreng Kampung,Rice,11.9,"Rice, anchovies, egg, long beans, chilli, shallots",Local-style fried rice with anchovies and vegetables.,Hot,Non-vegetarian
+F005,Chicken Rice,Rice,12.5,"Rice, roasted chicken, cucumber, soup, chilli sauce",Rice served with roasted chicken and soup.,Mild,Non-vegetarian
+F006,Nasi Lemak,Rice,10.5,"Coconut rice, sambal, anchovies, peanuts, egg, cucumber",Coconut rice served with traditional side dishes.,Hot,Non-vegetarian
+F007,Buttermilk Chicken Rice,Rice,14.9,"Rice, chicken, butter, milk, curry leaves, chilli",Rice topped with creamy buttermilk chicken.,Mild,Non-vegetarian
+F008,Teriyaki Chicken Bowl,Rice,15.9,"Rice, chicken, teriyaki sauce, broccoli, carrot",Rice bowl with grilled chicken and sweet teriyaki sauce.,Not spicy,Non-vegetarian
+F009,Grilled Salmon Rice Bowl,Rice,22.9,"Rice, salmon, cucumber, carrot, sesame dressing",Rice bowl topped with grilled salmon and vegetables.,Not spicy,Non-vegetarian
+F010,Egg Mayo Rice Bowl,Rice,9.5,"Rice, egg, mayonnaise, cucumber, spring onion",Simple rice bowl with egg mayonnaise.,Not spicy,Vegetarian
+F011,Spaghetti Bolognese,Pasta,14.9,"Spaghetti, minced beef, tomato, onion, herbs",Spaghetti served with a tomato and minced beef sauce.,Not spicy,Non-vegetarian
+F012,Chicken Carbonara,Pasta,15.9,"Spaghetti, chicken, cream, cheese, mushroom",Creamy pasta with chicken and mushrooms.,Not spicy,Non-vegetarian
+F013,Mushroom Aglio Olio,Pasta,13.9,"Spaghetti, mushroom, garlic, olive oil, parsley",Garlic and olive oil pasta with mushrooms.,Mild,Vegetarian
+F014,Seafood Marinara,Pasta,19.9,"Spaghetti, prawns, squid, tomato, garlic",Tomato-based pasta with seafood.,Mild,Non-vegetarian
+F015,Spicy Chicken Pasta,Pasta,15.5,"Pasta, chicken, chilli flakes, tomato, garlic",Pasta with chicken in a spicy tomato sauce.,Hot,Non-vegetarian
+F016,Mac and Cheese,Pasta,12.9,"Macaroni, cheese, milk, butter",Macaroni coated in a creamy cheese sauce.,Not spicy,Vegetarian
+F017,Grilled Chicken Chop,Western,18.9,"Chicken, black pepper sauce, potato wedges, salad",Grilled chicken served with potato wedges and salad.,Mild,Non-vegetarian
+F018,Fish and Chips,Western,17.9,"Fish fillet, batter, fries, salad, tartar sauce",Battered fish served with fries and salad.,Not spicy,Non-vegetarian
+F019,Beef Steak,Western,28.9,"Beef steak, black pepper sauce, mashed potato, vegetables",Grilled beef steak with sides.,Mild,Non-vegetarian
+F020,Chicken Mushroom Steak,Western,20.9,"Chicken, mushroom sauce, mashed potato, vegetables",Chicken steak served with mushroom sauce.,Not spicy,Non-vegetarian
+F021,Vegetable Lasagna,Western,16.9,"Pasta sheets, tomato, zucchini, mushroom, cheese",Baked pasta layered with vegetables and cheese.,Not spicy,Vegetarian
+F022,Crispy Chicken Burger,Burger,12.9,"Chicken patty, burger bun, lettuce, tomato, mayonnaise",Crispy chicken burger with fresh vegetables.,Not spicy,Non-vegetarian
+F023,Beef Cheese Burger,Burger,15.9,"Beef patty, cheese, burger bun, lettuce, tomato, sauce",Beef burger topped with cheese.,Not spicy,Non-vegetarian
+F024,Mushroom Burger,Burger,13.9,"Mushroom patty, burger bun, lettuce, tomato, cheese",Vegetarian-style burger with a mushroom patty.,Not spicy,Vegetarian
+F025,Spicy Chicken Burger,Burger,13.9,"Chicken patty, chilli sauce, burger bun, lettuce",Chicken burger with spicy sauce.,Hot,Non-vegetarian
+F026,Mushroom Soup,Soup,7.9,"Mushroom, milk, cream, onion, vegetable stock",Creamy mushroom soup.,Not spicy,Vegetarian
+F027,Tomato Soup,Soup,7.5,"Tomato, onion, garlic, vegetable stock, herbs",Smooth tomato soup with herbs.,Not spicy,Vegetarian
+F028,Chicken Soup,Soup,8.9,"Chicken, carrot, potato, celery, chicken stock",Clear soup with chicken and vegetables.,Not spicy,Non-vegetarian
+F029,French Fries,Sides,6.9,"Potato, seasoning, cooking oil",Crispy fried potato sticks.,Not spicy,Vegetarian
+F030,Onion Rings,Sides,7.9,"Onion, batter, seasoning, cooking oil",Crispy battered onion rings.,Not spicy,Vegetarian
+F031,Chicken Nuggets,Sides,8.9,"Chicken, coating, seasoning, dipping sauce",Chicken nuggets served with dipping sauce.,Not spicy,Non-vegetarian
+F032,Garden Salad,Sides,8.5,"Lettuce, cucumber, tomato, carrot, dressing",Fresh mixed vegetable salad.,Not spicy,Vegetarian
+F033,Chicken Satay,Local Food,13.9,"Chicken, turmeric, lemongrass, peanut sauce, cucumber",Grilled chicken skewers served with peanut sauce.,Mild,Non-vegetarian
+F034,Beef Satay,Local Food,15.9,"Beef, turmeric, lemongrass, peanut sauce, cucumber",Grilled beef skewers served with peanut sauce.,Mild,Non-vegetarian
+F035,Mee Goreng Mamak,Local Food,11.9,"Yellow noodles, tofu, potato, egg, tomato, chilli",Stir-fried noodles with a savoury spicy sauce.,Hot,Vegetarian
+F036,Curry Laksa,Local Food,13.9,"Noodles, tofu, bean sprouts, coconut milk, curry broth",Noodles served in a coconut curry broth.,Hot,Vegetarian
+F037,Chicken Rendang Rice,Local Food,16.9,"Rice, chicken, coconut milk, lemongrass, spices",Rice served with slow-cooked chicken rendang.,Mild,Non-vegetarian
+F038,Roti Canai with Dhal,Local Food,5.9,"Flatbread, flour, dhal, lentils, spices",Flaky flatbread served with lentil curry.,Mild,Vegetarian
+F039,Chicken Quesadilla,Mexican,14.9,"Tortilla, chicken, cheese, capsicum, onion",Toasted tortilla filled with chicken and cheese.,Mild,Non-vegetarian
+F040,Bean Quesadilla,Mexican,12.9,"Tortilla, beans, cheese, capsicum, onion",Toasted tortilla filled with beans and cheese.,Mild,Vegetarian
+F041,Margherita Pizza,Pizza,17.9,"Pizza dough, tomato sauce, mozzarella, basil","Classic pizza with tomato, cheese and basil.",Not spicy,Vegetarian
+F042,Chicken Pepperoni Pizza,Pizza,21.9,"Pizza dough, tomato sauce, cheese, chicken pepperoni",Pizza topped with chicken pepperoni and cheese.,Mild,Non-vegetarian
+F043,Tuna Sandwich,Sandwich,10.9,"Bread, tuna, mayonnaise, lettuce, cucumber",Sandwich filled with tuna and vegetables.,Not spicy,Non-vegetarian
+F044,Egg Salad Sandwich,Sandwich,8.9,"Bread, egg, mayonnaise, lettuce, cucumber",Sandwich with egg salad and vegetables.,Not spicy,Vegetarian
+F045,Chocolate Brownie,Dessert,7.9,"Chocolate, flour, sugar, butter, egg",Rich chocolate brownie.,Not spicy,Vegetarian
+F046,Vanilla Ice Cream,Dessert,5.9,"Milk, cream, sugar, vanilla",Vanilla-flavoured ice cream.,Not spicy,Vegetarian
+F047,Fresh Orange Juice,Drinks,6.5,"Orange, water",Fresh orange juice.,Not spicy,Vegetarian
+F048,Iced Lemon Tea,Drinks,4.9,"Tea, lemon, sugar, water",Chilled tea with lemon.,Not spicy,Vegetarian
+F049,Mineral Water,Drinks,2.0,Mineral water,Bottled drinking water.,Not spicy,Vegetarian
+F050,Iced Chocolate,Drinks,7.5,"Milk, chocolate, sugar, ice",Chilled chocolate milk drink.,Not spicy,Vegetarian
