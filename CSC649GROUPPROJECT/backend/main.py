@@ -24,6 +24,6 @@ def health_check():
 
 @app.get("/menu")
 def get_menu():
-    menu = pd.read_csv("backend/database/menu.csv")
+    menu = pd.read_csv("backend/data/restaurant_menu.csv")
 
     return menu.to_dict(orient="records")
