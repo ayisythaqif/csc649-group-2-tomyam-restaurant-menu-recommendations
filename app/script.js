@@ -12,6 +12,10 @@ const WELCOME_TEXT =
 // Ask your backend teammate for the exact host/port and route (e.g., http://127.0.0.1:8000/chat or /api/chat).
 const BACKEND_API_URL = "http://127.0.0.1:8000/api/chat";
 
+function normalizeQuery(rawText) {
+  return rawText.replace(/\s+/g, " ").trim();
+}
+
 function appendMessage(senderLabel, text, type) {
   const wrapper = document.createElement("div");
   wrapper.className = `message ${type === "user" ? "user-message" : "bot-message"}`;
@@ -53,7 +57,7 @@ async function fetchMenuRecommendation(query) {
 }
 
 async function handleSend(queryText) {
-  const cleaned = queryText.trim();
+  const cleaned = normalizeQuery(queryText);
   if (!cleaned) return;
 
   appendMessage("You", cleaned, "user");
@@ -68,7 +72,7 @@ async function handleSend(queryText) {
     loadingBubble.textContent = reply;
   } catch (error) {
     loadingBubble.textContent =
-      "Could not reach the backend Gemini API service. Make sure the backend server is running and CORS/endpoint URL matches.";
+      `Could not reach the backend Gemini API service (${error.message}). Make sure the backend server is running and the endpoint URL matches.`;
   } finally {
     userInput.disabled = false;
     sendBtn.disabled = false;
