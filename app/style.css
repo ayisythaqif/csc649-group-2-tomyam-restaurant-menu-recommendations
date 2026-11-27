@@ -167,3 +167,44 @@ body {
   font-size: 12px;
   color: #6b7280;
 }
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .app-shell {
+    padding: 16px;
+    border-radius: 10px;
+  }
+
+  .app-header h1 {
+    font-size: 20px;
+  }
+
+  .quick-prompts {
+    gap: 6px;
+  }
+
+  .clear-btn {
+    margin-left: 0;
+  }
+
+  .chat-box {
+    height: 320px;
+    padding: 12px;
+  }
+
+  .bubble {
+    max-width: 92%;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  #sendBtn {
+    width: 100%;
+    padding: 12px;
+  }
+}
