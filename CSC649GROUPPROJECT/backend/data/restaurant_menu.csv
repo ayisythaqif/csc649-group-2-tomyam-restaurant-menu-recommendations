@@ -1,0 +1,51 @@
+﻿food_id,food_name,category,price_RM,ingredients,description,spicy_level,dietary_type
+T001,Tomyam Ayam,Tomyam,12.0,"Chicken, lemongrass, galangal, lime leaves, chilli","Spicy and sour chicken soup with herbs.",Hot,Non-vegetarian
+T002,Tomyam Seafood,Tomyam,18.0,"Prawns, squid, fish, lemongrass, chilli","Spicy and sour mixed seafood soup.",Hot,Non-vegetarian
+T003,Tomyam Campur,Tomyam,16.0,"Chicken, prawns, squid, mushrooms, chilli","Mixed tomyam with chicken and seafood.",Hot,Non-vegetarian
+T004,Tomyam Daging,Tomyam,15.0,"Beef, lemongrass, galangal, chilli, lime","Spicy and sour beef soup.",Hot,Non-vegetarian
+T005,Tomyam Sayur,Tomyam,11.0,"Cabbage, carrot, mushrooms, tomato, chilli","Vegetable tomyam soup.",Medium,Vegetarian
+T006,Tomyam Putih Ayam,Tomyam,13.0,"Chicken, lemongrass, galangal, lime","Clear-style chicken tomyam.",Medium,Non-vegetarian
+T007,Tomyam Putih Seafood,Tomyam,19.0,"Prawns, squid, fish, lemongrass, lime","Clear-style seafood tomyam.",Medium,Non-vegetarian
+T008,Tomyam Kepala Ikan,Tomyam,22.0,"Fish head, tomato, lemongrass, chilli","Tomyam made with fish head.",Hot,Non-vegetarian
+T009,Tomyam Cendawan,Tomyam,12.0,"Mushrooms, tomato, lemongrass, chilli","Mushroom tomyam soup.",Medium,Vegetarian
+T010,Tomyam Poktek,Tomyam,20.0,"Prawns, squid, fish, mussels, lemongrass","Mixed seafood tomyam soup.",Hot,Non-vegetarian
+T011,Nasi Goreng Kampung,Nasi Goreng,10.0,"Rice, anchovies, egg, long beans, chilli","Village-style fried rice.",Medium,Non-vegetarian
+T012,Nasi Goreng Cina,Nasi Goreng,9.0,"Rice, egg, carrot, peas, spring onion","Mild fried rice with egg and vegetables.",Mild,Vegetarian
+T013,Nasi Goreng Ayam,Nasi Goreng,11.0,"Rice, chicken, egg, vegetables, soy sauce","Fried rice with chicken.",Mild,Non-vegetarian
+T014,Nasi Goreng Seafood,Nasi Goreng,14.0,"Rice, prawns, squid, egg, vegetables","Fried rice with seafood.",Medium,Non-vegetarian
+T015,Nasi Goreng Tomyam,Nasi Goreng,12.0,"Rice, chicken, tomyam paste, egg, vegetables","Fried rice flavoured with tomyam paste.",Hot,Non-vegetarian
+T016,Nasi Goreng Pattaya,Nasi Goreng,12.0,"Rice, chicken, egg, onion","Fried rice wrapped in an omelette.",Mild,Non-vegetarian
+T017,Nasi Goreng Daging,Nasi Goreng,13.0,"Rice, beef, egg, vegetables","Fried rice with beef.",Mild,Non-vegetarian
+T018,Nasi Goreng Ikan Masin,Nasi Goreng,11.0,"Rice, salted fish, egg, chilli","Fried rice with salted fish.",Medium,Non-vegetarian
+T019,Nasi Goreng Paprik Ayam,Nasi Goreng,13.0,"Rice, chicken, paprik sauce, vegetables","Rice served with chicken paprik.",Medium,Non-vegetarian
+T020,Nasi Goreng Belacan,Nasi Goreng,11.0,"Rice, shrimp paste, egg, vegetables, chilli","Fried rice seasoned with shrimp paste.",Hot,Non-vegetarian
+T021,Mee Goreng Mamak,Mi dan Bihun,10.0,"Yellow noodles, tofu, potato, egg, tomato","Stir-fried yellow noodles.",Medium,Vegetarian
+T022,Mee Goreng Seafood,Mi dan Bihun,14.0,"Yellow noodles, prawns, squid, egg, vegetables","Stir-fried noodles with seafood.",Medium,Non-vegetarian
+T023,Bihun Goreng,Mi dan Bihun,9.0,"Rice vermicelli, egg, cabbage, carrot","Stir-fried rice vermicelli.",Mild,Vegetarian
+T024,Bihun Sup,Mi dan Bihun,10.0,"Rice vermicelli, chicken broth, chicken, greens","Rice vermicelli in chicken broth.",Mild,Non-vegetarian
+T025,Kuey Teow Goreng,Mi dan Bihun,10.0,"Flat rice noodles, egg, bean sprouts, chives","Stir-fried flat rice noodles.",Medium,Vegetarian
+T026,Kuey Teow Kungfu,Mi dan Bihun,13.0,"Flat rice noodles, egg, chicken, seafood, gravy","Noodles served with egg gravy.",Mild,Non-vegetarian
+T027,Maggi Goreng,Mi dan Bihun,9.0,"Instant noodles, egg, vegetables, seasoning","Stir-fried instant noodles.",Medium,Vegetarian
+T028,Maggi Tomyam,Mi dan Bihun,10.0,"Instant noodles, tomyam broth, egg, vegetables","Instant noodles in tomyam broth.",Hot,Vegetarian
+T029,Kuey Teow Ladna,Mi dan Bihun,13.0,"Flat rice noodles, chicken, vegetables, gravy","Flat noodles topped with savoury gravy.",Mild,Non-vegetarian
+T030,Mee Hailam,Mi dan Bihun,12.0,"Yellow noodles, chicken, seafood, vegetables","Noodles with thick savoury gravy.",Mild,Non-vegetarian
+T031,Kailan Ikan Masin,Lauk Sampingan,9.0,"Kailan, salted fish, garlic","Stir-fried kailan with salted fish.",Mild,Non-vegetarian
+T032,Telur Dadar,Lauk Sampingan,4.0,"Egg, onion, salt, pepper","Fried omelette.",Mild,Vegetarian
+T033,Ayam Goreng,Lauk Sampingan,8.0,"Chicken, turmeric, spices, salt","Fried chicken with spices.",Mild,Non-vegetarian
+T034,Sotong Goreng Tepung,Lauk Sampingan,14.0,"Squid, flour, seasoning","Battered fried squid.",Mild,Non-vegetarian
+T035,Udang Goreng Kunyit,Lauk Sampingan,15.0,"Prawns, turmeric, onion, chilli","Prawns stir-fried with turmeric.",Medium,Non-vegetarian
+T036,Ayam Paprik,Lauk Sampingan,13.0,"Chicken, paprik sauce, onion, vegetables","Chicken cooked in paprik sauce.",Medium,Non-vegetarian
+T037,Daging Paprik,Lauk Sampingan,15.0,"Beef, paprik sauce, onion, vegetables","Beef cooked in paprik sauce.",Medium,Non-vegetarian
+T038,Tomyam Goreng Ayam,Lauk Sampingan,13.0,"Chicken, tomyam paste, onion, vegetables","Chicken stir-fried with tomyam seasoning.",Hot,Non-vegetarian
+T039,Sawi Goreng Bawang Putih,Lauk Sampingan,8.0,"Mustard greens, garlic, oil","Mustard greens stir-fried with garlic.",Mild,Vegetarian
+T040,Sup Sayur,Lauk Sampingan,7.0,"Cabbage, carrot, tomato, vegetable stock","Clear vegetable soup.",Mild,Vegetarian
+T041,Nasi Putih,Nasi,2.0,"Rice, water","Steamed white rice.",Mild,Vegetarian
+T042,Nasi Goreng Telur,Nasi Goreng,9.0,"Rice, egg, garlic, vegetables","Egg fried rice.",Mild,Vegetarian
+T043,Nasi Goreng Tomyam Seafood,Nasi Goreng,15.0,"Rice, prawns, squid, tomyam paste","Seafood fried rice with tomyam flavour.",Hot,Non-vegetarian
+T044,Nasi Goreng USA,Nasi Goreng,14.0,"Rice, chicken, fried egg, vegetables","Fried rice served with chicken and fried egg.",Mild,Non-vegetarian
+T045,Teh Ais,Minuman,3.0,"Tea, condensed milk, water, ice","Iced milk tea.",Not spicy,Vegetarian
+T046,Milo Ais,Minuman,3.5,"Milo, milk, water, ice","Iced Milo drink.",Not spicy,Vegetarian
+T047,Sirap Bandung,Minuman,3.5,"Rose syrup, milk, water, ice","Iced rose syrup with milk.",Not spicy,Vegetarian
+T048,Limau Ais,Minuman,3.0,"Lime, water, sugar, ice","Iced lime drink.",Not spicy,Vegetarian
+T049,Teh O Ais,Minuman,2.5,"Tea, sugar, water, ice","Iced black tea.",Not spicy,Vegetarian
+T050,Air Kosong,Minuman,0.5,"Drinking water","Plain drinking water.",Not spicy,Vegetarian
