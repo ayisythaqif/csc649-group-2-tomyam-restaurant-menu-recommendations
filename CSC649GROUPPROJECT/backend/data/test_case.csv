@@ -14,3 +14,8 @@
 "TC013","Food Recommendation","Recommend a chicken dish.","Chatbot recommends an available chicken dish and gives its correct price.","Pass if correct"
 "TC014","Dietary Information","Which vegetarian options are available?","Chatbot lists the items marked Vegetarian and advises customers to verify ingredients.","Pass if correct"
 "TC015","Unknown Information","Does Tomyam Ayam contain peanuts?","Chatbot does not guess and advises the customer to confirm directly with the restaurant.","Pass if correct"
+"TC016","Menu Information","What is Tomyam Putih Seafood?","Chatbot explains that Tomyam Putih Seafood is a clear-style seafood tomyam and costs RM19.00.","Pass if correct"
+"TC017","Price Accuracy","Berapa harga Sotong Goreng Tepung?","Chatbot answers RM14.00.","Pass if correct"
+"TC018","Budget Recommendation","I have RM20. Recommend a meal with a drink.","Chatbot recommends a suitable food and drink combination within RM20.00, such as Tomyam Ayam (RM12.00) and Teh Ais (RM3.00).","Pass if correct"
+"TC019","Menu Information","What drinks are available?","Chatbot lists the available drinks: Teh Ais, Milo Ais, Sirap Bandung, Limau Ais, Teh O Ais and Air Kosong.","Pass if correct"
+"TC020","Language Understanding","Boleh cadangkan makanan mi dengan seafood?","Chatbot understands the Malay question and recommends Mee Goreng Seafood for RM14.00.","Pass if correct"
