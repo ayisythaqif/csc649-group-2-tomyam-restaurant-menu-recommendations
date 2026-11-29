@@ -1,4 +1,4 @@
-# csc649-group-2-malay-thai-restauran-menu-recommendations
+# csc649-group-2-tomyam-restaurant-menu-recommendations
 A menu recommendations chatbot for csc649 group project
 
 ## 👥 Team & Responsibilities
