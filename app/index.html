@@ -11,14 +11,15 @@
     <header class="app-header">
       <h1>Menu Recommendations Chatbot</h1>
       <p class="subtitle">Domain-specific meal & menu assistant powered by custom menu data and LLM</p>
-      <p id="apiStatus" class="subtitle">Backend Endpoint: <code>http://127.0.0.1:8000/api/chat</code></p>
     </header>
 
     <section class="quick-prompts" aria-label="Sample menu prompts">
       <span class="quick-label">Try a prompt:</span>
-      <button type="button" class="chip" data-prompt="Recommend a high-protein lunch option.">High-protein lunch</button>
-      <button type="button" class="chip" data-prompt="Suggest a budget-friendly dinner under RM15.">Budget dinner</button>
-      <button type="button" class="chip" data-prompt="What are good light breakfast choices?">Light breakfast</button>
+      <button type="button" class="chip" data-prompt="What can I eat with RM15?">Under RM15</button>
+      <button type="button" class="chip" data-prompt="Show me spicy food.">Spicy food</button>
+      <button type="button" class="chip" data-prompt="Do you have vegetarian food?">Vegetarian</button>
+      <button type="button" class="chip" data-prompt="What local Malaysian food do you have?">Malaysian food</button>
+      <button type="button" class="chip" data-prompt="What is suitable for a light meal?">Light meal</button>
       <button type="button" id="clearBtn" class="clear-btn">Clear chat</button>
     </section>
 
@@ -26,7 +27,7 @@
       <div class="message bot-message">
         <div class="role">Menu Assistant</div>
         <div class="bubble">
-          Hello! Ask me for menu recommendations based on meal time, preferences, budget, or dietary needs.
+          Hello! Ask me for menu recommendations based on budget (like under RM10 or RM15), spicy or non-spicy preferences, vegetarian options, local Malaysian food, pasta, rice, burgers, drinks, or desserts.
         </div>
       </div>
     </section>
@@ -35,12 +36,17 @@
       <input
         id="userInput"
         type="text"
-        placeholder="Ask for a menu recommendation..."
+        aria-label="Enter your menu question"
+        placeholder="e.g., What can I eat with RM15? or Show me spicy food."
         autocomplete="off"
         required
       />
-      <button type="submit" id="sendBtn">Send</button>
+      <button type="submit" id="sendBtn" aria-label="Send message">Send</button>
     </form>
+
+    <p class="subtitle" style="margin-top: 8px; margin-bottom: 0; font-size: 12px;">
+      Tip: Press Enter to send or click any quick prompt above.
+    </p>
 
     <footer class="disclaimer">
       Disclaimer: Menu suggestions are provided for general informational purposes only, not professional medical or nutritional advice.
