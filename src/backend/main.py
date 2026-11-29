@@ -10,8 +10,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
-from CSC649GROUPPROJECT.backend.rag.faq_rag import retrieve_faqs
-from CSC649GROUPPROJECT.backend.menu_retrieval import retrieve_menu_items
+from src.backend.rag.faq_rag import retrieve_faqs
+from src.backend.menu_retrieval import retrieve_menu_items
 
 
 # ==========================================
