@@ -5,15 +5,15 @@ This document records discussions, decisions and action items throughout the dev
 
 ## Meeting 1
 
-**Date:** [Enter date]
+**Date:** 2 November 2026
 
-**Meeting Type:** [Online / Physical]
+**Meeting Type:** [Online]
 
 **Members Present:**
-- [Member 1]
-- [Member 2]
-- [Member 3]
-- [Member 4]
+- MUHAMMAD AYISY THAQIF BIN MOHD AZMAN
+- AFIQ MUHAIMIN BIN NASMI ZARUDIN
+- AHMAD SHAHRUWARDHI BIN JOHARI
+- SYAHIRUL HAKIM BIN KAMARUZAMAN
 
 ### Discussion
 
@@ -31,38 +31,31 @@ This document records discussions, decisions and action items throughout the dev
 
 | Task | Assigned To | Deadline |
 |---|---|---|
-| [Task] | [Member] | [Date] |
-| [Task] | [Member] | [Date] |
+| [Project leader] | [MUHAMMAD AYISY THAQIF BIN MOHD AZMAN] | 5 November 2026 |
+| [Domain specialist] | [SYAHIRUL HAKIM BIN KAMARUZAMAN] | 5 November 2026 |
+| [Backend developer] | [AFIQ MUHAIMIN BIN NASMI ZARUDIN] | 5 November 2026 |
+| [Frontend developer] | [AHMAD SHAHRUWARDHI BIN JOHARI] | 5 November 2026 |
 
 ---
 
 ## Meeting 2
 
-**Date:** [Enter date]
+**Date:** [ 23 November 2026]
 
-**Meeting Type:** [Online / Physical]
+**Meeting Type:** Physical
 
 **Members Present:**
-- [Member 1]
-- [Member 2]
-- [Member 3]
-- [Member 4]
-
+- MUHAMMAD AYISY THAQIF BIN MOHD AZMAN
+- AFIQ MUHAIMIN BIN NASMI ZARUDIN
+- AHMAD SHAHRUWARDHI BIN JOHARI
+- SYAHIRUL HAKIM BIN KAMARUZAMAN
+- 
 ### Discussion
 
 - Reviewed chatbot development progress.
 - Discussed dataset integration.
 - Identified issues and possible improvements.
 
-### Decisions
-
-[Record the decisions made during the meeting.]
-
-### Action Items
-
-| Task | Assigned To | Deadline |
-|---|---|---|
-| [Task] | [Member] | [Date] |
 
 ---
 
